@@ -1,0 +1,33 @@
+<div class="contact-container">
+  <mat-card class="contact-card">
+    <h2>Contact Us</h2>
+
+    <form [formGroup]="form" (ngSubmit)="submit()">
+
+      <mat-form-field appearance="fill" class="full-width">
+        <mat-label>Name</mat-label>
+        <input matInput formControlName="name">
+      </mat-form-field>
+
+      <mat-form-field appearance="fill" class="full-width">
+        <mat-label>Email</mat-label>
+        <input matInput formControlName="email">
+      </mat-form-field>
+
+      <mat-form-field appearance="fill" class="full-width">
+        <mat-label>Subject</mat-label>
+        <input matInput formControlName="subject">
+      </mat-form-field>
+
+      <mat-form-field appearance="fill" class="full-width">
+        <mat-label>Message</mat-label>
+        <textarea matInput formControlName="message" rows="6"></textarea>
+      </mat-form-field>
+
+      <button mat-raised-button color="primary" class="full-width" [disabled]="form.invalid">
+        Send Message
+      </button>
+
+    </form>
+  </mat-card>
+</div>

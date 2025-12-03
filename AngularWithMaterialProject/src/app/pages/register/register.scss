@@ -1,0 +1,41 @@
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f5f6fa;
+  padding: 20px;
+}
+
+.register-card {
+  width: 100%;
+  max-width: 430px;
+  padding: 30px 25px;
+  border-radius: 12px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+.row {
+  display: flex;
+  gap: 15px;
+}
+
+.full {
+  width: 100%;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.btn-register {
+  margin-top: 15px;
+  padding: 10px 0;
+  font-size: 16px;
+  font-weight: 600;
+}
